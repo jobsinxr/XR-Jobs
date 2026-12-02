@@ -1,7 +1,7 @@
 <!-- prettier-ignore-start -->
 # XR Jobs — 2026
 
-<sub><small>Last updated: Dec 1, 2026 at 01:53 UTC</small></sub>
+<sub><small>Last updated: Dec 2, 2026 at 10:46 UTC</small></sub>
 
 Daily XR, AR, and VR jobs curated by Jobs in XR.
 Updated daily by [Jobs in XR](https://jobsinxr.com?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs).
@@ -12,6 +12,10 @@ Visit [Jobs in XR](https://jobsinxr.com?utm_source=github&utm_medium=repo&utm_ca
 
 | Company | Position | Location | Workplace | Type | Date |
 | ------- | -------- | -------- | --------- | ---- | ---- |
+| **[Roblox](https://jobsinxr.com/jobs/roblox-workforce-manager-trust-and-safety-operations-0165ddb1?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Workforce Manager - Trust & Safety Operations](https://jobsinxr.com/jobs/roblox-workforce-manager-trust-and-safety-operations-0165ddb1?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | San Mateo, CA, United States | On Site | Full Time | Dec 1 |
+| **[Roblox](https://jobsinxr.com/jobs/roblox-product-support-manager-red-team-4e14cad2?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Product Support Manager, Red Team](https://jobsinxr.com/jobs/roblox-product-support-manager-red-team-4e14cad2?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | San Mateo, CA, United States | On Site | Full Time | Nov 30 |
+| **[Roblox](https://jobsinxr.com/jobs/roblox-safety-threat-investigator-2eb8ca3d?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Safety Threat Investigator](https://jobsinxr.com/jobs/roblox-safety-threat-investigator-2eb8ca3d?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | San Mateo, CA, United States | On Site | Full Time | Nov 30 |
+| **[Snap Inc.](https://jobsinxr.com/jobs/snap-inc-software-engineer-graphics-8c2c9e1a?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Software Engineer, Graphics](https://jobsinxr.com/jobs/snap-inc-software-engineer-graphics-8c2c9e1a?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | Vienna, Austria | On Site | Full Time | Nov 30 |
 | **[Roblox](https://jobsinxr.com/jobs/roblox-manager-moderation-product-support-415defb2?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Manager, Moderation Product Support](https://jobsinxr.com/jobs/roblox-manager-moderation-product-support-415defb2?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | Gurugram, Haryana, India | On Site | Full Time | Nov 27 |
 | **[Roblox](https://jobsinxr.com/jobs/roblox-lead-moderation-escalations-6f283424?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Lead, Moderation Escalations](https://jobsinxr.com/jobs/roblox-lead-moderation-escalations-6f283424?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | Gurugram, Haryana, India | On Site | Full Time | Nov 27 |
 | **[Roblox](https://jobsinxr.com/jobs/roblox-product-support-specialist-economy-safety-4c5a43aa?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Product Support Specialist, Economy Safety](https://jobsinxr.com/jobs/roblox-product-support-specialist-economy-safety-4c5a43aa?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | Gurugram, Haryana, India | On Site | Full Time | Nov 27 |
@@ -58,19 +62,15 @@ Visit [Jobs in XR](https://jobsinxr.com?utm_source=github&utm_medium=repo&utm_ca
 | **[Snap Inc.](https://jobsinxr.com/jobs/snap-inc-principal-software-engineer-a8ce2835?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Principal Software Engineer](https://jobsinxr.com/jobs/snap-inc-principal-software-engineer-a8ce2835?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | Los Angeles, California | On Site | Full Time | Nov 10 |
 | **[Snap Inc.](https://jobsinxr.com/jobs/snap-inc-principal-software-engineer-ads-format-b5640dc5?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Principal Software Engineer, Ads Format](https://jobsinxr.com/jobs/snap-inc-principal-software-engineer-ads-format-b5640dc5?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | Palo Alto, California | On Site | Full Time | Nov 10 |
 | **[Snap Inc.](https://jobsinxr.com/jobs/snap-inc-principal-software-engineer-business-experience-c7415d67?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Principal Software Engineer, Business Experience](https://jobsinxr.com/jobs/snap-inc-principal-software-engineer-business-experience-c7415d67?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | Palo Alto, California | On Site | Full Time | Nov 10 |
-| **[Snap Inc.](https://jobsinxr.com/jobs/snap-inc-quality-engineer-2377033e?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Quality Engineer](https://jobsinxr.com/jobs/snap-inc-quality-engineer-2377033e?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | Vienna, Austria | On Site | Full Time | Nov 10 |
-| **[Snap Inc.](https://jobsinxr.com/jobs/snap-inc-senior-manager-gtm-architect-4e4103b6?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Senior Manager, GTM Architect](https://jobsinxr.com/jobs/snap-inc-senior-manager-gtm-architect-4e4103b6?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | New York, New York | On Site | Full Time | Nov 10 |
-| **[Snap Inc.](https://jobsinxr.com/jobs/snap-inc-senior-marketing-scientist-ee3f414b?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Senior Marketing Scientist](https://jobsinxr.com/jobs/snap-inc-senior-marketing-scientist-ee3f414b?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | Singapore, Singapore | On Site | Full Time | Nov 10 |
-| **[Snap Inc.](https://jobsinxr.com/jobs/snap-inc-software-engineer-c-f20a26b5?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | **[Software Engineer, C++](https://jobsinxr.com/jobs/snap-inc-software-engineer-c-f20a26b5?utm_source=github&utm_medium=repo&utm_campaign=github-xr-jobs)** | Paris, France | On Site | Full Time | Nov 10 |
 
 ---
 
-**Current Stats:** 50 jobs | 4% remote | 3 companies | 15 salary ranges listed
+**Current Stats:** 50 jobs | 4% remote | 3 companies | 14 salary ranges listed
 _Note: Stats are based on the current generated GitHub snapshot._
 
 ## Archive
 
-- [2026-12-01 archive](archive/2026-12-01.md)
+- [2026-12-02 archive](archive/2026-12-02.md)
 
 ## About This Repository
 
